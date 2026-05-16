@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+backend/env/
+backend/venv/
+
+# AI Models (Weights)
+*.pth
+
+# Data (Büyük veri setlerini yoksay)
+backend/data/*
+!backend/data/README.md
+backend/movie-data/*
+!backend/movie-data/README.md
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+
+# Environment variables
+.env
